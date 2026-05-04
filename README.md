@@ -1,61 +1,210 @@
 # Hi, I'm Ehsan 👋
 
-🎓 4th-year Computing Science student at Simon Fraser University  
-🔧 Focused on IT Support, Networking, and Systems  
-
-I’m passionate about solving real-world technical issues, building system-level projects, and supporting users through practical, hands-on solutions.
+### Computing Science Student | Networking • Cybersecurity • IT Support & Operations
 
 ---
 
-## 💻 Technical Skills
+## About Me
 
-- **Networking:** CCNA-level routing & switching, network troubleshooting  
-- **Systems:** Linux (CLI), process management, memory concepts  
-- **Programming:** C, C++, Python  
-- **Tools:** Docker, Git, CMake  
-- **IT Support:** Diagnosing and resolving hardware, software, and network issues  
+- I build hands-on labs focused on networking, cybersecurity, and IT support to understand how real systems behave and fail.
+- I enjoy troubleshooting technical problems by breaking them down into symptoms, causes, tools, and solutions.
+- I am developing practical experience with packet analysis, Linux systems, network setup, security fundamentals, and technical documentation.
 
 ---
 
-## 🚀 Featured Projects
+## Technical Skills
 
-🔹 **TCP Client-Server System (C, Linux)**  
-- Built socket-based communication using AF_UNIX  
-- Implemented message handling between processes  
+### 🖧 Networking
 
-🔹 **Custom Memory Allocator (C)**  
-- Designed low-level memory management logic  
-- Focused on debugging and efficiency  
-
-🔹 **Multithreaded Programs (C, pthread)**  
-- Implemented thread creation and synchronization  
-- Solved race conditions using mutex locks  
-
-🔹 **Blockchain Simulation (C)**  
-- Implemented hashing and proof-of-work logic  
-- Explored data integrity and validation concepts  
+<table>
+<tr>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/ethernet-on.png" width="34"><br>
+<sub><b>TCP/IP OSI</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/router.png" width="34"><br>
+<sub><b>Routing</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/switch.png" width="34"><br>
+<sub><b>Switching</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/activity-history.png" width="34"><br>
+<sub><b>Troubleshooting</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/network.png" width="34"><br>
+<sub><b>Subnetting</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/domain.png" width="34"><br>
+<sub><b>DNS</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/server.png" width="34"><br>
+<sub><b>DHCP</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/wifi.png" width="34"><br>
+<sub><b>Wireless</b></sub>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📌 Currently
+### 🔐 Cybersecurity
 
-- Preparing for IT Support / Network Analyst co-op roles  
-- Strengthening networking and system-level programming skills  
-- Working toward cybersecurity-focused certifications  
+<table>
+<tr>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/security-checked.png" width="34"><br>
+<sub><b>Security Principles</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/password.png" width="34"><br>
+<sub><b>Identity & Access</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/phishing.png" width="34"><br>
+<sub><b>Phishing Awareness</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/cyber-security.png" width="34"><br>
+<sub><b>Threat Analysis</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/error.png" width="34"><br>
+<sub><b>Risk Assessment</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/firewall.png" width="34"><br>
+<sub><b>Security Controls</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/combo-chart.png" width="34"><br>
+<sub><b>Log Monitoring</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/search.png" width="34"><br>
+<sub><b>Incident Review</b></sub>
+</td>
+</tr>
+</table>
 
 ---
 
-## 🧠 Experience Highlights
+### 🧰 IT Support / Systems
 
-- **President & Co-Founder – Afghanistan Student Union at SFU**  
-  Leading a growing team, organizing large-scale events, and managing operations  
-
-- **IT Support & Peer Tutor – WUSC SFU**  
-  Supporting students with technical issues, system setup, and troubleshooting  
+<table>
+<tr>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/technical-support.png" width="34"><br>
+<sub><b>Support</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/linux.png" width="34"><br>
+<sub><b>Linux</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/windows-10.png" width="34"><br>
+<sub><b>Windows</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/maintenance.png" width="34"><br>
+<sub><b>Diagnostics</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/workstation.png" width="34"><br>
+<sub><b>Hardware</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/software-installer.png" width="34"><br>
+<sub><b>Software</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/console.png" width="34"><br>
+<sub><b>CLI</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/checklist.png" width="34"><br>
+<sub><b>Docs</b></sub>
+</td>
+</tr>
+</table>
 
 ---
 
-## 📫 Contact
+### ⚙️ Tools & Programming
 
-- LinkedIn: [Add your link]  
-- Email: [Add your email]
+<table>
+<tr>
+<!-- Wireshark replacement -->
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/network-card.png" width="34"><br>
+<sub><b>Wireshark</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/python.png" width="34"><br>
+<sub><b>Python</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/source-code.png" width="34"><br>
+<sub><b>C/C++</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/bash.png" width="34"><br>
+<sub><b>Bash</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/git.png" width="34"><br>
+<sub><b>Git</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/docker.png" width="34"><br>
+<sub><b>Docker</b></sub>
+</td>
+<!-- CMake replacement -->
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/settings.png" width="34"><br>
+<sub><b>CMake</b></sub>
+</td>
+<td align="center" width="95">
+<img src="https://img.icons8.com/color/48/virtualbox.png" width="34"><br>
+<sub><b>VirtualBox</b></sub>
+</td>
+</tr>
+</table>
+
+---
+
+## Projects
+
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
+<h3>🏠 Home LAN Lab</h3>
+<p><b>Focus:</b> Networking fundamentals</p>
+<p>Home network design, subnetting, DNS/DHCP basics, connectivity troubleshooting, and Wireshark packet review.</p>
+<p><code>Wireshark</code> <code>VirtualBox</code> <code>Linux</code></p>
+</td>
+
+<td align="center" width="33%" valign="top">
+<h3>🏡 Smart Home Network Lab</h3>
+<p><b>Focus:</b> IoT networking & basic security</p>
+<p>Smart device mapping, IoT traffic observation, segmentation concepts, and device access security.</p>
+<p><code>Wireshark</code> <code>Router Settings</code> <code>Network Scanning</code></p>
+</td>
+
+<td align="center" width="33%" valign="top">
+<h3>🔐 Security Log Investigation Lab</h3>
+<p><b>Focus:</b> Security analysis</p>
+<p>Authentication log review, failed login analysis, suspicious activity patterns, and incident notes.</p>
+<p><code>Linux</code> <code>auth.log</code> <code>grep</code> <code>Bash</code></p>
+</td>
+</tr>
+</table>
+
+---
