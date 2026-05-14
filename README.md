@@ -185,10 +185,11 @@
 <table>
 <tr>
 <td align="center" width="33%" valign="top">
-<h3>🏠 Home LAN Lab</h3>
-<p><b>Focus:</b> Networking fundamentals</p>
-<p>Home network design, subnetting, DNS/DHCP basics, connectivity troubleshooting, and Wireshark packet review.</p>
-<p><code>Wireshark</code> <code>VirtualBox</code> <code>Linux</code></p>
+<h3>🏢 YourTechBuddy Small Office Network</h3>
+<p><b>Focus:</b> VLANs, VLSM, ACLs, DHCP/DNS, NAT/PAT</p>
+<p>Designed and documented a realistic small-business network in Cisco Packet Tracer with VLAN segmentation, router-on-a-stick, server-based DHCP, DNS, guest Wi-Fi isolation, SSH management, port security, ACL policies, and NAT/PAT internet access.</p>
+<p><code>Cisco Packet Tracer</code> <code>VLANs</code> <code>ACLs</code> <code>NAT/PAT</code></p>
+<p><a href="https://github.com/EhsanHamdard/YourTechBuddy-Small-Office-Network">View Project</a></p>
 </td>
 
 <td align="center" width="33%" valign="top">
