@@ -193,10 +193,11 @@
 </td>
 
 <td align="center" width="33%" valign="top">
-<h3>🏡 Smart Home Network Lab</h3>
-<p><b>Focus:</b> IoT networking & basic security</p>
-<p>Smart device mapping, IoT traffic observation, segmentation concepts, and device access security.</p>
-<p><code>Wireshark</code> <code>Router Settings</code> <code>Network Scanning</code></p>
+<h3>🏠 Smart Home IoT Network Simulation</h3>
+<p><b>Focus:</b> IoT connectivity, device monitoring, and MCU automation</p>
+<p>Completed and documented an in-class Cisco Packet Tracer IoT lab showing smart home device connectivity, Home Gateway configuration review, wireless IoT registration, Tablet IoT Monitor usage, and basic MCU/LED automation using Blockly.</p>
+<p><code>Cisco Packet Tracer</code> <code>IoT</code> <code>Home Gateway</code> <code>Blockly</code></p>
+<p><a href="https://github.com/EhsanHamdard/smart-home-iot-network-simulation">View Project</a></p>
 </td>
 
 <td align="center" width="33%" valign="top">
