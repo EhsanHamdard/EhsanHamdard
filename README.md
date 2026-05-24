@@ -141,7 +141,6 @@
 
 <table>
 <tr>
-<!-- Wireshark replacement -->
 <td align="center" width="95">
 <img src="https://img.icons8.com/color/48/network-card.png" width="34"><br>
 <sub><b>Wireshark</b></sub>
@@ -166,7 +165,6 @@
 <img src="https://img.icons8.com/color/48/docker.png" width="34"><br>
 <sub><b>Docker</b></sub>
 </td>
-<!-- CMake replacement -->
 <td align="center" width="95">
 <img src="https://img.icons8.com/color/48/settings.png" width="34"><br>
 <sub><b>CMake</b></sub>
@@ -201,10 +199,11 @@
 </td>
 
 <td align="center" width="33%" valign="top">
-<h3>🔐 Security Log Investigation Lab</h3>
-<p><b>Focus:</b> Security analysis</p>
-<p>Authentication log review, failed login analysis, suspicious activity patterns, and incident notes.</p>
-<p><code>Linux</code> <code>auth.log</code> <code>grep</code> <code>Bash</code></p>
+<h3>🛡️ Cybersecurity Risk Analysis Report</h3>
+<p><b>Focus:</b> Risk assessment, privacy analysis, and security controls</p>
+<p>Prepared a public portfolio version of an academic cybersecurity risk analysis project assessing malware, phishing, firmware, and cloud privacy risks for a fictional construction organisation, with CIA analysis, risk prioritisation, treatment recommendations, and visual summaries.</p>
+<p><code>Risk Assessment</code> <code>CIA Analysis</code> <code>Privacy</code> <code>Security Controls</code></p>
+<p><a href="https://github.com/EhsanHamdard/cybersecurity-risk-analysis-treatment-report">View Project</a></p>
 </td>
 </tr>
 </table>
